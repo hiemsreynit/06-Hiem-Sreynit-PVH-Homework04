@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRD Travel</title>
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dangrek&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moulpali&family=Outfit:wght@100..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dangrek&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moulpali&family=Outfit:wght@100..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+      body {
+        font-family: "Outfit", sans-serif;
+        padding-left: 140px;
+        padding-right: 140px;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Volkhov", serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      class="w-100vw flex justify-between items-center py-6 sticky top-0 bottom-0 bg-transparent z-50"
+    >
+      <a
+        class="logo w-full flex items-baseline justify-start lg:text-4xl text-secondary font-bold"
+        href="index.html"
+      >
+        <span>Jad</span>
+        <div class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"></div>
+        <div class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"></div>
+      </a>
+      <nav class="w-full">
+        <ul
+          class="flex justify-between items-center gap-x-16 text-secondary font-medium lg:text-lg"
+        >
+          <li><a href="/src/pages/destination.html">Destinations</a></li>
+          <li><a href="/src/pages/hotel.html">Hotels</a></li>
+          <li><a href="/src/pages/tourPackage.html">Flights</a></li>
+          <li><a href="/src/pages/tourPackage.html">Bookings</a></li>
+        </ul>
+      </nav>
+      <section class="w-full flex justify-end items-center pl-20">
+        <ul class="w-full flex justify-between items-center">
+          <button class="text-secondary font-medium lg:text-lg text-md">
+            Login
+          </button>
+          <button
+            class="border border-secondary rounded-sm py-2 px-6 max-w-fit text-secondary font-medium lg:text-lg text-md"
+          >
+            Sign Up
+          </button>
+          <section class="flex">
+            <p>EN</p>
+            <select name="language" id="lang"></select>
+          </section>
+        </ul>
+      </section>
+    </header>
+    <main class="flex flex-col gap-y-50">
+      <section class="mt-20 relative flex justify-between items-center w-full">
+        <img
+          src="/src/images/icons/bg-decore.svg"
+          alt=""
+          class="absolute -right-40 -top-50"
+        />
+        <section class="flex flex-col justify-between items-start gap-y-4">
+          <img
+            src="/src/images/icons/Decore-underline.svg"
+            alt="underline-decor"
+            class="absolute lg:top-33 lg:left-70 z-0"
+          />
+          <p class="text-xl lg:text-2xl font-bold text-accent">
+            Best Destinations around the world
+          </p>
+          <h1 class="text-4xl lg:text-8xl font-bold text-secondary">
+            Travel, enjoy <br />and live a new <br />and full life
+          </h1>
+          <p class="text-secondary/70 lg:text-lg font-medium">
+            Built Wicket longer admire do barton vanity itself do in it.
+            <br />Preferred to sportsmen it engrossed listening. Park gate
+            <br />sell they west hard for the.
+          </p>
+          <section class="flex justify-start items-center gap-x-12 w-full">
+            <button
+              class="bg-primary py-3 px-6 rounded-sm text-white shadow-xl shadow-primary/30"
+            >
+              Find out more
+            </button>
+            <section class="flex justify-start items-center gap-x-4">
+              <figure
+                class="bg-accent rounded-4xl p-6 shadow-xl shadow-accent/40"
+              >
+                <img src="/src/images/icons/Polygon.svg" alt="" />
+              </figure>
+              <p class="text-secondary/80 lg:text-xl">Play Demo</p>
+            </section>
+          </section>
+        </section>
+        <section class="flex absolute right-0 lg:-top-16">
+          <img src="src/images/icons/hero-sec-Image.svg" alt="woman" />
+        </section>
+      </section>
+      <article>
+        <section class="flex flex-col justify-center items-center gap-y-4">
+          <p class="text-secondary/60 font-medium lg:text-xl text-md">
+            Top Selling
+          </p>
+          <h2 class="text-secondary md:text-6xl font-bold">Top Destinations</h2>
+        </section>
+        <article class="w-full flex justify-evenly items-center mt-20">
+          <article
+            class="w-80 md:rounded-3xl bg-[url(/src/images/home-card-img-1.png)] bg-size-[152%] bg-[position: 55%_1%] bg-no-repeat bg-top h-110 flex justify-center items-end gap-y-4 shadow-lg shadow-secondary/10"
+          >
+            <section
+              class="bg-white w-full px-8 pb-4 h-[25%] rounded-b-3xl flex flex-col justify-center gap-y-4 text-md md:text-lg text-secondary/80"
+            >
+              <section class="flex justify-between items-center">
+                <p class="">Rome, Italy</p>
+                <p>$5,24k</p>
+              </section>
+              <section class="flex justify-start items-center gap-x-8">
+                <img src="/src/images/icons/send.svg" alt="send icon" />
+                <p>10 Days Trip</p>
+              </section>
+            </section>
+          </article>
+          <article
+            class="w-80 md:rounded-3xl bg-[url(/src/images/home-card-img-2.png)] bg-size-[152%] bg-[position: 55%_1%] bg-no-repeat bg-top h-110 flex justify-center items-end gap-y-4 shadow-lg shadow-secondary/10"
+          >
+            <section
+              class="bg-white w-full px-8 pb-4 h-[25%] rounded-b-3xl flex flex-col justify-center gap-y-4 text-md md:text-lg text-secondary/80"
+            >
+              <section class="flex justify-between items-center">
+                <p class="">London, UK</p>
+                <p>$4,2k</p>
+              </section>
+              <section class="flex justify-start items-center gap-x-8">
+                <img src="/src/images/icons/send.svg" alt="send icon" />
+                <p>12 Days Trip</p>
+              </section>
+            </section>
+          </article>
+          <article
+            class="w-80 md:rounded-3xl bg-[url(/src/images/home-card-img-3.png)] bg-size-[152%] bg-[position: 55%_1%] bg-no-repeat bg-top h-110 flex justify-center items-end gap-y-4 shadow-lg shadow-secondary/10"
+          >
+            <section
+              class="bg-white w-full px-8 pb-4 h-[25%] rounded-b-3xl flex flex-col justify-center gap-y-4 text-md md:text-lg text-secondary/80"
+            >
+              <section class="flex justify-between items-center">
+                <p class="">Full, Europe</p>
+                <p>$15k</p>
+              </section>
+              <section class="flex justify-start items-center gap-x-8">
+                <img src="/src/images/icons/send.svg" alt="send icon" />
+                <p>28 Days Trip</p>
+              </section>
+            </section>
+          </article>
+        </article>
+      </article>
+      <article class="flex items-center justify-between gap-x-20 px-20">
+        <article>
+          <section class="flex flex-col justify-center gap-y-6">
+            <p class="text-xl font-bold text-secondary/70">Easy and Fast</p>
+            <h2 class="text-secondary md:text-6xl font-bold">
+              Book Your Next Trip <br />In 3 Easy Steps
+            </h2>
+            <section class="flex items-center justify-between w-fit gap-x-5">
+              <img src="src/images/icons/Rectangle-1.svg" alt="" />
+              <article class="flex flex-col items-start justify-center">
+                <p class="font-bold text-secondary/80 md:text-lg text-md">
+                  Choose Destination
+                </p>
+                <p class="text-secondary/60 md:text-md md:text-lg leading-5">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing
+                  <br />elit. Quibusdam molestias reiciendis.
+                </p>
+              </article>
+            </section>
+            <section class="flex items-center justify-between w-fit gap-x-5">
+              <img src="src/images/icons/Rectangle-2.svg" alt="" />
+              <article class="flex flex-col items-start justify-center">
+                <p class="font-bold text-secondary/80 md:text-lg text-md">
+                  Choose Destination
+                </p>
+                <p class="text-secondary/60 md:text-md md:text-lg leading-5">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing
+                  <br />elit. Quibusdam molestias reiciendis.
+                </p>
+              </article>
+            </section>
+            <section class="flex items-center justify-between w-fit gap-x-5">
+              <img src="src/images/icons/Rectangle-3.svg" alt="" />
+              <article class="flex flex-col items-start justify-center">
+                <p class="font-bold text-secondary/80 md:text-lg text-md">
+                  Choose Destination
+                </p>
+                <p class="text-secondary/60 md:text-md md:text-lg leading-5">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing
+                  <br />elit. Quibusdam molestias reiciendis.
+                </p>
+              </article>
+            </section>
+          </section>
+        </article>
+        <article
+          class="relative bg-white w-fit shadow-lg shadow-secondary/10 px-0 pb-4 md:rounded-3xl"
+        >
+          <article
+            class="w-90 md:rounded-3xl bg-[url(/src/images/card-img.png)] bg-size-[90%] bg-[position: 55%_1%] bg-no-repeat bg-top h-90 flex flex-col justify-end items-start gap-y-4 px-6 pb-2"
+          >
+            <p class="text-secondary text-lg">Trip to Greece</p>
+            <p class="text-secondary/70 text-md">14-29 June | by Robbin Join</p>
+            <section class="flex items-center gap-x-3">
+              <div class="bg-gray-200 p-3 rounded-full">
+                <img src="/src/images/icons/leaf.svg" alt="leaf icon" />
+              </div>
+              <div class="bg-gray-200 p-3 rounded-full">
+                <img src="/src/images/icons/map.svg" alt="leaf icon" />
+              </div>
+              <div class="bg-gray-200 p-3 rounded-full">
+                <img src="/src/images/icons/send-2.svg" alt="leaf icon" />
+              </div>
+            </section>
+            <section class="w-full flex justify-between items-center">
+              <section class="flex items-center gap-x-2">
+                <div>
+                  <img
+                    src="/src/images/icons/building.svg"
+                    alt="building icon"
+                  />
+                </div>
+                <p class="text-secondary/70 text-md">24 people going</p>
+              </section>
+              <img src="/src/images/icons/heart.svg" alt="heart icon" />
+            </section>
+          </article>
+          <article
+            class="absolute bg-white -right-25 top-45 z-10 w-fit p-6 rounded-2xl flex items-start gap-x-3 shadow-2xl shadow-secondary/20"
+          >
+            <img
+              src="/src/images/castle.png"
+              alt="castle image"
+              class="rounded-full"
+            />
+            <section class="flex flex-col items-start gap-y-3">
+              <section class="flex flex-col items-start gap-y-0">
+                <p class="text-secondary/80 text-md">Ongoing</p>
+                <p class="text-secondary text-md md:text-lg">Trip to rome</p>
+              </section>
+              <section class="flex flex-col items-start gap-y-0">
+                <p><span class="text-purple-500">40%</span> Complete</p>
+                <progress
+                  value="40"
+                  max="100"
+                  class="rounded-full overflow-hidden h-1.5 [&::-webkit-progress-bar]:bg-slate-200 [&::-webkit-progress-value]:bg-purple-500 [&::-moz-progress-bar]:bg-purple-500"
+                ></progress>
+              </section>
+            </section>
+          </article>
+        </article>
+      </article>
+    </main>
+    <footer class="mt-40 pb-20">
+      <section class="flex justify-between items-center">
+          <section class="flex flex-col items-start leading-5 gap-y-6">
+            <section
+              class="logo w-full flex items-center justify-start lg:text-4xl text-secondary font-bold"
+            >
+              <span>Jad</span>
+              <div
+                class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"
+              ></div>
+              <div
+                class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"
+              ></div>
+            </section>
+            <p class="text-secondary/80">Book your trip in minute, get full <br>control for much longer</p>
+          </section>
+          <section class="flex flex-col items-start gap-y-3">
+            <p class="text-secondary font-bold text-lg md:text-2xl">Company</p>
+            <section class="text-secondary/80 text-md md:text-lg flex flex-col items-start gap-y-0">
+                <p>About</p>
+                <p>Career</p>
+                <p>Mobile</p>
+            </section>
+          </section>
+          <section class="flex flex-col items-start gap-y-3">
+            <p class="text-secondary font-bold text-lg md:text-2xl">Contact</p>
+            <section class="text-secondary/80 text-md md:text-lg flex flex-col items-start gap-y-0">
+                <p>About</p>
+                <p>Career</p>
+                <p>Mobile</p>
+            </section>
+          </section>
+          <section class="flex flex-col items-start gap-y-3">
+            <p class="text-secondary font-bold text-lg md:text-2xl">More</p>
+            <section class="text-secondary/80 text-md md:text-lg flex flex-col items-start gap-y-0">
+                <p>About</p>
+                <p>Career</p>
+                <p>Mobile</p>
+            </section>
+          </section>
+          <section class="flex flex-col gap-y-3 items-start">
+            <div class="flex items-center gap-x-2">
+                <div class="bg-white shadow-xl shadow-gray-300 p-4 rounded-full"><i class="fa-brands fa-facebook-f"></i></div>
+                <div class="bg-white shadow-xl shadow-gray-300 p-4 rounded-full"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <p class="text-lg md:text-2xl text-secondary/90 font-medium">Discover Our App</p>
+            <section class="flex items-center gap-x-4">
+                <div class="bg-black rounded-4xl flex justify-between items-center px-3 py-1 w-fit">
+                    <img class="w-5 h-5" src="/src/images/icons/playstore.svg" alt="playstore icon">
+                    <div class="flex flex-col items-start ">
+                        <p class="font-bold text-white text-[6px]">GET IT ON</p>
+                        <P class="font-light text-white/70 text-2xs">GOOGLE PLAY</P>
+                    </div>
+                </div>
+                <div class="bg-black rounded-4xl flex justify-between items-center px-3 py-1 w-fit">
+                    <img class="w-5 h-5" src="/src/images/icons/apple.svg" alt="playstore icon">
+                    <div class="flex flex-col items-start ">
+                        <p class="font-bold text-white text-[6px]">AVAILABLE ON THE</p>
+                        <P class="font-light text-white/70 text-2xs">APPLE STORE</P>
+                    </div>
+                </div>
+            </section>
+          </section>
+      </section>
+      <p class="text-secondary/80 text-lg text-center mt-20">All right reserved@jado.co</p>
+    </footer>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script> -->
+  </body>
+</html>

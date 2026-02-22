@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dangrek&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moulpali&family=Outfit:wght@100..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dangrek&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Moulpali&family=Outfit:wght@100..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="../output.css">
+    <style>
+      body:not(.bg-hero) {
+        font-family: "Outfit", sans-serif;
+        padding-left: 140px;
+        padding-right: 140px;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Volkhov", serif;
+      }
+    </style>
+</head>
+<body>
+    <header
+      class=" w-100vw flex justify-between items-center py-6 sticky top-0 bottom-0 bg-white z-50"
+    >
+      <a
+        class="logo w-full flex items-baseline justify-start lg:text-4xl text-secondary font-bold"
+        href="/index.html"
+      >
+        <span>Jad</span>
+        <div class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"></div>
+        <div class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"></div>
+      </a>
+      <nav class="w-full">
+        <ul
+          class="flex justify-between items-center gap-x-16 text-secondary font-medium lg:text-lg"
+        >
+          <li><a href="/src/pages/destination.html">Destinations</a></li>
+          <li><a href="/src/pages/hotel.html">Hotels</a></li>
+          <li><a href="/src/pages/tourPackage.html">Flights</a></li>
+          <li><a href="/src/pages/tourPackage.html">Bookings</a></li>
+        </ul>
+      </nav>
+      <section class="w-full flex justify-end items-center pl-20">
+        <ul class="w-full flex justify-between items-center">
+          <button class="text-secondary font-medium lg:text-lg text-md">
+            Login
+          </button>
+          <button
+            class="border border-secondary rounded-sm py-2 px-6 max-w-fit text-secondary font-medium lg:text-lg text-md"
+          >
+            Sign Up
+          </button>
+          <section class="flex">
+            <p>EN</p>
+            <select name="language" id="lang"></select>
+          </section>
+        </ul>
+      </section>
+    </header>
+    <main class="flex flex-col gap-y-24">
+        <section class="flex flex-col justify-center gap-y-8 bg-hero bg-[url('../src/images/bg-img-dest.png')] bg-size-[100%] bg-no-repeat bg-center py-40">
+            <h1 class="text-4xl lg:text-6xl text-white text-center">Enjoy in the best way!</h1>
+            <p class="font-medium text-xl md:text-2xl text-white text-center">Enjoy our services for your trip time</h5>
+            <section class="">
+               <form class="w-full max-w-6xl mx-auto p-4">
+                <nav class="flex">
+                  <button type="button" class="flex items-center gap-2 px-6 py-3 bg-white text-orange-500 rounded-t-xl font-semibold border-b-2 border-white">
+                    <img src="../images/icons/world.svg" alt="">
+                     Public Tours
+                  </button>
+                  <button type="button" class="flex items-center gap-2 px-6 py-3 bg-white/20 text-white rounded-t-xl rounded-b-0 font-semibold backdrop-blur-md">
+                    <img src="../images/icons/group-people.svg" alt="">
+                    Private Tours
+                  </button>
+                </nav>
+
+                <div class="bg-white rounded-b-2xl rounded-tr-2xl shadow-xl p-4 flex flex-wrap lg:flex-nowrap items-center gap-y-4">
+                  
+                  <div class="flex-1 px-4 border-r border-gray-200">
+                    <label for="people" class="text-sm font-bold text-gray-800 flex items-center gap-2">
+                      <img src="../images/icons/group-people.svg" alt=""> 
+                      Number of people
+                    </label>
+                    <select id="people" class="w-full text-gray-400 bg-transparent py-1 focus:outline-none cursor-pointer">
+                      <option>Choose number</option>
+                    </select>
+                  </div>
+
+                  <div class="flex-1 px-4 border-r border-gray-200">
+                    <label for="date" class="text-sm font-bold text-gray-800 flex items-center gap-2">
+                      <img src="../images/icons/calendar.svg" alt="">
+                      Date
+                    </label>
+                    <input type="text" id="date" placeholder="Choose Date" class="w-full text-gray-400 py-1 focus:outline-none">
+                  </div>
+
+                  <div class="flex-1 px-4 border-r border-gray-200">
+                    <label for="tour" class="text-sm font-bold text-gray-800 flex items-center gap-2">
+                      <img src="../images/icons/flag.svg" alt="">
+                      Tour
+                    </label>
+                    <select id="tour" class="w-full text-gray-400 bg-transparent py-1 focus:outline-none">
+                      <option>Select Tour</option>
+                    </select>
+                  </div>
+
+                  <div class="pl-4">
+                    <button type="submit" class="bg-orange-500 hover:bg-orange-600 p-4 rounded-xl text-white shadow-lg transition-colors">
+                       <img src="../images/icons/search-icon.svg" alt="">
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </section>
+        </section>
+        <section>
+            <section class="w-full flex flex-col items-start gap-y-8">
+                <section class="w-full flex gap-x-2 items-baseline">
+                    <img src="../images/fier.svg" alt="discount icon">
+                    <h3 class="text:2xl md:text-3xl lg:text-5xl font-bold text-secondary">Best Deal Hotels</h3>
+                </section>
+                <section class="w-full flex items-center justify-between">
+                    <p class="text-secondary/60 text:lg">Quality as judged by customers. Book at the ideal price!</p>
+                    <section class="flex items-center gap-x-2">
+                        <img src="../images/right-arrow.svg" alt="" class="bg-accent-1 p-3 rounded-full">
+                        <img src="../images/right-arrow.svg" alt="" class="rotate-180 bg-accent-1 p-3 rounded-full">
+                    </section>
+                </section>
+                <section class="w-full rounded-4xl grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-y-12">
+                    <section class="relative flex">
+                        <img src="../images/img-hotel.png.png" alt="" class="rounded-4xl">
+                        <section class="absolute left-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 right-6 w-[60%] bg-white rounded-4xl h-full flex flex-col gap-y-4 px-7 pb-2">
+                            <section class="flex justify-end">
+                                <img src="../images/icons/fav.svg" alt="">
+                            </section>
+                            <section class="w-fit">
+                                <p class="font-medium px-3 py-1 bg-pink-100/50 rounded-2xl text-sm border border-gray-400/30">Luxury</p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex">
+                        <img src="../images/img-hotel.png.png" alt="" class="rounded-4xl">
+                        <section class="absolute left-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 right-6 w-[60%] bg-white rounded-4xl h-full flex flex-col gap-y-4 px-7 pb-2">
+                            <section class="flex justify-end">
+                                <img src="../images/icons/fav.svg" alt="">
+                            </section>
+                            <section class="w-fit">
+                                <p class="font-medium px-3 py-1 bg-pink-100/50 rounded-2xl text-sm border border-gray-400/30">Luxury</p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex">
+                        <img src="../images/img-hotel.png.png" alt="" class="rounded-4xl">
+                        <section class="absolute left-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 right-6 w-[60%] bg-white rounded-4xl h-full flex flex-col gap-y-4 px-7 pb-2">
+                            <section class="flex justify-end">
+                                <img src="../images/icons/fav.svg" alt="">
+                            </section>
+                            <section class="w-fit">
+                                <p class="font-medium px-3 py-1 bg-pink-100/50 rounded-2xl text-sm border border-gray-400/30">Luxury</p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex">
+                        <img src="../images/img-hotel.png.png" alt="" class="rounded-4xl">
+                        <section class="absolute left-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 right-6 w-[60%] bg-white rounded-4xl h-full flex flex-col gap-y-4 px-7 pb-2">
+                            <section class="flex justify-end">
+                                <img src="../images/icons/fav.svg" alt="">
+                            </section>
+                            <section class="w-fit">
+                                <p class="font-medium px-3 py-1 bg-pink-100/50 rounded-2xl text-sm border border-gray-400/30">Luxury</p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                </section>
+            </section>
+
+            <hr class="text-gray-300/40 mt-32 mb-32">
+
+            <section class="w-full flex-col items-start gap-y-8">
+                <section class="w-full flex gap-x-2 items-baseline">
+                    <h3 class="text:2xl md:text-3xl lg:text-5xl font-bold text-secondary">Top Rated Hotels</h3>
+                </section>
+                <section class="w-full flex items-end justify-between">
+                    <p class="text-secondary/60 text-lg">Quality as judged by customers. Book at the ideal price!</p>
+                    <a class="text-white px-6 py-3 bg-accent-1 rounded-full border border-gray-400/20 flex items-center gap-x-2">
+                        <button>
+                                        View more
+                        </button>
+                        <img src="../images/right-arrow.svg" alt="">
+                    </a>
+                </section>
+                <section class="flex flex-nowrap justify-start gap-x-6 items-center overflow-x-auto [scrollbar-width:none] min-h-150 w-full">
+                    <section class="relative flex flex-none w-87.5 h-125">
+                        <img src="../images/journey-1.png" alt="" class="rounded-4xl w-full h-72 object-cover">
+                        <section class="absolute right-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 top-60 w-full bg-white rounded-4xl flex flex-col gap-y-4 px-7 py-8 shadow-lg">
+                            <section class="absolute -top-4 right-8 flex justify-end items-baseline gap-x-2 bg-white px-4 py-1 border border-gray-400/30 rounded-full w-fit">
+                                <img src="../images/icons/star.svg" alt="" class="text-accent-1 w-4 h-4">
+                                <p class="font-bold ">4.96 <span class="font-normal text-secondary/60 text-sm">(672 reviews)</span></p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex flex-none w-87.5 h-125">
+                        <img src="../images/journey-1.png" alt="" class="rounded-4xl w-full h-72 object-cover">
+                        <section class="absolute right-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 top-60 w-full bg-white rounded-4xl flex flex-col gap-y-4 px-7 py-8 shadow-lg">
+                            <section class="absolute -top-4 right-8 flex justify-end items-baseline gap-x-2 bg-white px-4 py-1 border border-gray-400/30 rounded-full w-fit">
+                                <img src="../images/icons/star.svg" alt="" class="text-accent-1 w-4 h-4">
+                                <p class="font-bold ">4.96 <span class="font-normal text-secondary/60 text-sm">(672 reviews)</span></p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex flex-none w-87.5 h-125">
+                        <img src="../images/journey-1.png" alt="" class="rounded-4xl w-full h-72 object-cover">
+                        <section class="absolute right-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 top-60 w-full bg-white rounded-4xl flex flex-col gap-y-4 px-7 py-8 shadow-lg">
+                            <section class="absolute -top-4 right-8 flex justify-end items-baseline gap-x-2 bg-white px-4 py-1 border border-gray-400/30 rounded-full w-fit">
+                                <img src="../images/icons/star.svg" alt="" class="text-accent-1 w-4 h-4">
+                                <p class="font-bold ">4.96 <span class="font-normal text-secondary/60 text-sm">(672 reviews)</span></p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex flex-none w-87.5 h-125">
+                        <img src="../images/journey-1.png" alt="" class="rounded-4xl w-full h-72 object-cover">
+                        <section class="absolute right-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 top-60 w-full bg-white rounded-4xl flex flex-col gap-y-4 px-7 py-8 shadow-lg">
+                            <section class="absolute -top-4 right-8 flex justify-end items-baseline gap-x-2 bg-white px-4 py-1 border border-gray-400/30 rounded-full w-fit">
+                                <img src="../images/icons/star.svg" alt="" class="text-accent-1 w-4 h-4">
+                                <p class="font-bold ">4.96 <span class="font-normal text-secondary/60 text-sm">(672 reviews)</span></p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                    <section class="relative flex flex-none w-87.5 h-125">
+                        <img src="../images/journey-1.png" alt="" class="rounded-4xl w-full h-72 object-cover">
+                        <section class="absolute right-6 top-6 bg-white p-2 rounded-full">
+                            <img src="../images/icons/heart-1.svg" alt="" class="">
+                        </section>
+                        <section class="absolute border border-gray-500/20 top-60 w-full bg-white rounded-4xl flex flex-col gap-y-4 px-7 py-8 shadow-lg">
+                            <section class="absolute -top-4 right-8 flex justify-end items-baseline gap-x-2 bg-white px-4 py-1 border border-gray-400/30 rounded-full w-fit">
+                                <img src="../images/icons/star.svg" alt="" class="text-accent-1 w-4 h-4">
+                                <p class="font-bold ">4.96 <span class="font-normal text-secondary/60 text-sm">(672 reviews)</span></p>
+                            </section>
+                            <section>
+                                <p class="text-lg md:text-xl lg:text-2xl font-bold">Fairmont Resort, Dubai, <br>
+                                    United Arab Emirates
+                                </p>
+                            </section>
+                            <section class="w-full flex justify-between items-center">
+                                <section class="flex items-center gap-x-2">
+                                    <img src="../images/icons/location.svg" alt="">
+                                    <p>Dubai, UAE</p>
+                                </section>
+                                <section class="flex items-center gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                            <section class="flex justify-between items-center">
+                                <section class="flex items-baseline gap-x-2">
+                                    <p class="text-lg md:text-xl lg:text-2xl font-bold">$148.25</p>
+                                    <p class="text-secondary/70">/ night</p>
+                                </section>
+                                <section>
+                                    <button class="px-4 py-2 bg-gray-100 rounded-full border border-gray-400/20">
+                                        Book Now
+                                    </button>
+                                </section>
+                            </section>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </section>
+        <section class="flex flex-col items-center gap-y-8">
+                <section class="w-fit relative flex  bg-accent-1 pl-28 pr-6 py-4 rounded-full">
+                    <section class="flex">
+                        <img src="../images/dest-card-1.png" alt="" class="rounded-full w-8 h-8 border border-white/50 absolute left-6 top-3">
+                        <img src="../images/dest-card-2.png" alt="" class="rounded-full w-8 h-8 border border-white/50 absolute left-10 top-3">
+                        <img src="../images/dest-card-3.png" alt="" class="rounded-full w-8 h-8 border border-white/50 absolute left-14 top-3">
+                    </section>
+                    <p class="text-white">Testimonials</p>
+                </section>
+
+                <h3 class="text-secondary font-bold text-2xl md:text-3xl lg:text-5xl">Don't our word for it</h3>
+
+                <section class="flex justify-between items-center gap-x-32">
+                    <img src="../images/img-testimonial.png.png" alt="">
+                    <section class="flex items-center justify-evenly gap-x-3">
+                        <img src="../images/right-arrow.svg" alt="" class="rotate-180 bg-gray-200 p-3 rounded-full">
+                        <section class="w-fit flex flex-col gap-y-4 shadow-2xl shadow-secondary/40 p-10 rounded-3xl">
+                            <p class="text-secondary text-2xl font-bold">The best booking system</p>
+                            <p class="text-secondary/70">I've been using the hotel booking system for several years <br>
+                                now, and it's become my go-to platform for planning my trips. <br>
+                                The interface is user-friendly, and I appreciate the detailed <br>
+                                information and real-time availability of hotels.
+                            </p>
+                            <section class="flex items-end justify-between">
+                                <section class="flex items-center gap-x-3">
+                                    <img src="../images/author.png.png" alt="">
+                                    <section class="flex flex-col items-start gap-y-2">
+                                        <p>Sara Mohamed</p>
+                                        <p>Jakatar</p>
+                                    </section>
+                                </section>
+                                <section class="flex gap-x-1">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                    <img src="../images/icons/star.svg" alt="">
+                                </section>
+                            </section>
+                        </section>
+                        <img src="../images/right-arrow.svg" alt="" class="bg-gray-200 p-3 rounded-full">
+                    </section>
+                </section>
+            </section>
+    </main>
+    <footer class="mt-40 pb-20">
+      <section class="flex justify-between items-center">
+          <section class="flex flex-col items-start leading-5 gap-y-6">
+            <section
+              class="logo w-full flex items-center justify-start lg:text-4xl text-secondary font-bold"
+            >
+              <span>Jad</span>
+              <div
+                class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"
+              ></div>
+              <div
+                class="bg-primary border-4 border-black w-6 h-6 rounded-2xl"
+              ></div>
+            </section>
+            <p class="text-secondary/80">Book your trip in minute, get full <br>control for much longer</p>
+          </section>
+          <section class="flex flex-col items-start gap-y-3">
+            <p class="text-secondary font-bold text-lg md:text-2xl">Company</p>
+            <section class="text-secondary/80 text-md md:text-lg flex flex-col items-start gap-y-0">
+                <p>About</p>
+                <p>Career</p>
+                <p>Mobile</p>
+            </section>
+          </section>
+          <section class="flex flex-col items-start gap-y-3">
+            <p class="text-secondary font-bold text-lg md:text-2xl">Contact</p>
+            <section class="text-secondary/80 text-md md:text-lg flex flex-col items-start gap-y-0">
+                <p>About</p>
+                <p>Career</p>
+                <p>Mobile</p>
+            </section>
+          </section>
+          <section class="flex flex-col items-start gap-y-3">
+            <p class="text-secondary font-bold text-lg md:text-2xl">More</p>
+            <section class="text-secondary/80 text-md md:text-lg flex flex-col items-start gap-y-0">
+                <p>About</p>
+                <p>Career</p>
+                <p>Mobile</p>
+            </section>
+          </section>
+          <section class="flex flex-col gap-y-3 items-start">
+            <div class="flex items-center gap-x-2">
+                <div class="bg-white shadow-xl shadow-gray-300 p-4 rounded-full"><i class="fa-brands fa-facebook-f"></i></div>
+                <div class="bg-white shadow-xl shadow-gray-300 p-4 rounded-full"><i class="fa-brands fa-instagram"></i></div>
+            </div>
+            <p class="text-lg md:text-2xl text-secondary/90 font-medium">Discover Our App</p>
+            <section class="flex items-center gap-x-4">
+                <div class="bg-black rounded-4xl flex justify-between items-center px-3 py-1 w-fit">
+                    <img class="w-5 h-5" src="../images/icons/playstore.svg" alt="playstore icon">
+                    <div class="flex flex-col items-start ">
+                        <p class="font-bold text-white text-[6px]">GET IT ON</p>
+                        <P class="font-light text-white/70 text-2xs">GOOGLE PLAY</P>
+                    </div>
+                </div>
+                <div class="bg-black rounded-4xl flex justify-between items-center px-3 py-1 w-fit">
+                    <img class="w-5 h-5" src="../images/icons/apple.svg" alt="playstore icon">
+                    <div class="flex flex-col items-start ">
+                        <p class="font-bold text-white text-[6px]">AVAILABLE ON THE</p>
+                        <P class="font-light text-white/70 text-2xs">APPLE STORE</P>
+                    </div>
+                </div>
+            </section>
+          </section>
+      </section>
+      <p class="text-secondary/80 text-lg text-center mt-20">All right reserved@jado.co</p>
+    </footer>
+</body>
+</html>
